@@ -448,7 +448,7 @@ class _AddProjectFormState extends State<_AddProjectForm> {
                 _L(
                   'Status',
                   DropdownButtonFormField<String>(
-                    initialValue: _status,
+                    value: _status,
                     items: const [
                       DropdownMenuItem(
                         value: 'Belum Mulai',
